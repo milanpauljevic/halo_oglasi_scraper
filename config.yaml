@@ -2,7 +2,7 @@
 # Posle izmene samo commit-uj fajl — sledeće pokretanje koristi nove vrednosti.
 
 grad: beograd              # deo URL-a, npr. beograd, novi-sad
-lokacija: novi-beograd     # opština kao u URL-u HaloOglasi (beograd-novi-beograd); prazno = ceo grad
+lokacija: novi-beograd     # jedna opština bez kvačica, npr. vracar, savski-venac; prazno = ceo grad
 
 cena_max: 600              # EUR; null = bez ograničenja
 cena_min: null             # EUR
